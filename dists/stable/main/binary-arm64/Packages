@@ -1,0 +1,17 @@
+Package: lsi
+Version: 1.4.0-1
+Architecture: arm64
+Maintainer: Salem Ben Aissa <aissasell@gmail.com>
+Installed-Size: 8912
+Filename: pool/main/l/lsi/lsi_1.4.0-1_arm64.deb
+Size: 4015338
+MD5sum: 81359288adbda40e38ad2daf050b1abc
+SHA1: aef511c01096a3b32f4017139841f213cf2960b9
+SHA256: fc84d33ef53509cc16e3593d50de41c1f329df87ee6cd047945202aec9d2d1a4
+Section: utils
+Priority: optional
+Homepage: https://github.com/aissasell/lsi
+Description: An interactive eza-like terminal file explorer with Nerd Fonts and themes
+ lsi renders inline directly below your shell prompt with Nerd Font icons,
+ metadata columns, file operations, and a live preview pane.
+

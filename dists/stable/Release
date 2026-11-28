@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 28 Nov 2026 00:30:50 +0000
+Description: Debian and Ubuntu APT repository for lsi
+Label: aissasell APT Repository
+Origin: aissasell
+Suite: stable
+MD5Sum:
+ b2e6a3392c6ad6578dcd583c88b4fc6e              645 main/binary-amd64/Packages
+ 73ea857ea0b9206bef17e0e52e1d40e7              462 main/binary-amd64/Packages.gz
+ 259a9f084881e456fb5884a4d0d2ccdb              645 main/binary-arm64/Packages
+ 608d9ebfe2aa4661d7b1d30d6a2e50a4              462 main/binary-arm64/Packages.gz
+SHA1:
+ 85411f5be7db522604cda48ee7d198e245747139              645 main/binary-amd64/Packages
+ a7cc935d391010753d946e08f5de1290201d4b9d              462 main/binary-amd64/Packages.gz
+ 3a1524123201dacf1e3b0e408f654bec3a846f8d              645 main/binary-arm64/Packages
+ 689fa6b7ab0a24256615916c5a310a39f56385f4              462 main/binary-arm64/Packages.gz
+SHA256:
+ 43a8d53908ddb521aac95ff5d80ffbc6f1c7708514fb44c65df057181d8bcc83              645 main/binary-amd64/Packages
+ 0fae8368ec4cc4d34b1a4a3a64e61ace710758b7b343a2bde5bd61320e59478d              462 main/binary-amd64/Packages.gz
+ e2fffd0ca7a2e0670ef8ca2ed4c9b86637125d842e779603a828d126e4211f70              645 main/binary-arm64/Packages
+ f070b22a75cf207aea742820828c30536b3baa6856e1ce0becfb00540b9bf2b8              462 main/binary-arm64/Packages.gz
+SHA512:
+ 33eb5efbb16d5a07297454f97b3f5a6bad8004cb4b79091350d9a76933ccb65fe5a943fd38b3f3890f27733e23fefd884090e6dcafe6eb83b9456da103444d63              645 main/binary-amd64/Packages
+ 46497d60262a030ea28a26c118f53009425b571946d6c3d2e268d8ef88a43eaa24841b281620892e2a34d173a074f96ad03cd66c9746ef1caa9ebb13fa3312c7              462 main/binary-amd64/Packages.gz
+ d5eb80f3533bf670539fe107c4643d539f28e80ee99b072b019c857ba95d90cebb3c3bb819f888ed242df6181955c59212e18bc6fbafe6d04e4c64c868622968              645 main/binary-arm64/Packages
+ 6fca52ae270e4b46ad43a4d56322ee420f4c57b681ba8f8446374ae15070601082fff49cb6f31f9be87faaadaab9704f05de32aa82106cae1cfb9380c6769de9              462 main/binary-arm64/Packages.gz
