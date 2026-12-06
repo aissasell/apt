@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>aissasell Apt Repository</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <img
+      src="assets/aissasell-frame-alpha-icon.png"
+      width="300"
+      height=""
+      alt=""
+    />
+    <h1>aissasell APT Repository</h1>
+    <h2>lsi - interactive ls</h2>
+    <pre>
+      $ curl -fsSL https://aissasell.github.io/apt/pubkey.gpg | sudo gpg --dearmor -o /etc/apt/keyrings/aissasell.gpg
+      $ echo "deb [signed-by=/etc/apt/keyrings/aissasell.gpg] https://aissasell.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/aissasell.list
+      $ sudo apt update && sudo apt install lsi
+    </pre>
+  </body>
+</html>
