@@ -90,9 +90,9 @@ Maintainer: Salem Ben Aissa <aissasell@gmail.com>
 Installed-Size: 0
 Filename: pool/main/l/lsi/lsi_1.9.0-1_arm64.deb
 Size: 628
-MD5sum: eb7b59fc77577df9cd3ca2876a9af5be
-SHA1: 177143ec65455d4accc40f1f5a944750af9938b2
-SHA256: c78248c609c1c06d17cd4af0518a82c8fc2859bf419c3cd18b32de116fe70a38
+MD5sum: aacb64b4cf0e83c80382b5eee1b801b4
+SHA1: 811ee9138de2b4ad470e7c4eb0c08bc180d536f2
+SHA256: ec941117c7e7434c20e91d2bf3fec58b225a83e4adc8e623823709af750b0ac9
 Section: utils
 Priority: optional
 Homepage: https://github.com/aissasell/lsi
