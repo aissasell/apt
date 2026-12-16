@@ -100,3 +100,20 @@ Description: An interactive eza-like terminal file explorer with Nerd Fonts and 
  lsi renders inline directly below your shell prompt with Nerd Font icons,
  metadata columns, file operations, and a live preview pane.
 
+Package: lsi
+Version: 1.9.0-2
+Architecture: arm64
+Maintainer: Salem Ben Aissa <aissasell@gmail.com>
+Installed-Size: 9703
+Filename: pool/main/l/lsi/lsi_1.9.0-2_arm64.deb
+Size: 4328936
+MD5sum: 60a592256146258f39f4628154d33549
+SHA1: a7afb059759e9fc727951ab0d52c6c02eca5f07f
+SHA256: 079a2b4951fbf3727227c20fe7fbaa14d6617df9da2f858c8c09c38d11faf08f
+Section: utils
+Priority: optional
+Homepage: https://github.com/aissasell/lsi
+Description: An interactive eza-like terminal file explorer with Nerd Fonts and themes
+ lsi renders inline directly below your shell prompt with Nerd Font icons,
+ metadata columns, file operations, and a live preview pane.
+
