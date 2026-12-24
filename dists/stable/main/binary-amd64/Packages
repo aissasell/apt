@@ -153,3 +153,21 @@ Description: An interactive eza-like terminal file explorer with Nerd Fonts and 
  lsi renders inline directly below your shell prompt with Nerd Font icons,
  metadata columns, file operations, and a live preview pane.
 
+Package: pray
+Version: 0.1.2-1
+Architecture: amd64
+Maintainer: Salem Ben Aissa <aissasell@gmail.com>
+Installed-Size: 6756
+Filename: pool/main/p/pray/pray_0.1.2-1_amd64.deb
+Size: 2222056
+MD5sum: 5f03724bdabdb79378e0270631d0940b
+SHA1: 26f9243011ced09c548a2331b5d6304eeb7f6233
+SHA256: bf4753276c32d123833c91f429341ea9d60a6a42b89b9fccfb824db3b57018b3
+Section: utils
+Priority: optional
+Homepage: https://github.com/aissasell/pray
+Description: Fast Rust CLI for daily Islamic prayer times via IslamicAPI
+ pray fetches daily Islamic prayer times and displays them with Nerd Font
+ icons, timezone-aware countdowns, offline stale-cache fallback, and
+ single-line shell prompt output (--oneline).
+

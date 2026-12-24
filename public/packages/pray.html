@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>aissasell APT Repository — pray</title></head>
+<body>
+  <h1>aissasell APT Repository — pray</h1>
+  <pre>sudo install -d -m 0755 /etc/apt/keyrings
+sudo curl -fsSL https://aissasell.github.io/apt/pubkey.gpg -o /etc/apt/keyrings/aissasell.asc
+sudo chmod 0644 /etc/apt/keyrings/aissasell.asc
+echo "deb [signed-by=/etc/apt/keyrings/aissasell.asc] https://aissasell.github.io/apt stable main" | sudo tee /etc/apt/sources.list.d/aissasell.list
+sudo apt update && sudo apt install pray</pre>
+</body>
+</html>
